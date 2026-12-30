@@ -38,7 +38,7 @@ int main(void)
         if(choice == 0)
         {
             printf("you won the toss.\n");
-            printf("1.Bat  2.Ball\n");
+            printf("1.Bat  2.Bowl\n");
             scanf("%d",&dec);
             while(dec < 1 || dec > 2)
             {
@@ -78,7 +78,7 @@ int main(void)
            if(choice == 1)
            {
                printf("You won the toss.\n");
-               printf("1.Bat  2.Ball\n");
+               printf("1.Bat  2.Bowl\n");
             scanf("%d",&dec);
             while(dec < 1 || dec > 2)
             {
@@ -221,7 +221,7 @@ int main(void)
     printf("----------------------------------------\n");
 
       printf("Your score: %d run\n",playerscore);
-        printf("Coputer scoore: %d run\n",computerscore);
+        printf("Coputer score: %d run\n",computerscore);
       if(playerscore >  computerscore)
       {
           printf("Congrats! You win.\n");
