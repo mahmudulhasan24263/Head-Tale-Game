@@ -31,7 +31,7 @@ int main(void)
     computer = rand() % 5 + 1;
     sum = computer + player;
     printf("Your number:%d\n", player);
-    printf("Computer number: %d\n", computer);
+    printf("Computer's number: %d\n", computer);
     if(sum % 2 == 0)
     {
         printf("It's a tale.");
@@ -100,7 +100,7 @@ int main(void)
 
            else
            {
-               printf("Computer won the toss.\n");
+               printf("Computer'sthe toss.\n");
                dec = rand() % 2 + 1;
             if (dec == 1)
             {
@@ -144,7 +144,7 @@ int main(void)
       printf("Your score:%d run\n",playerscore);
       printf("Target: %d run\n", target);
 
-      printf("\n======Computer bating======\n");
+      printf("\n======Computer's bating======\n");
       while(1)
       {
           computer = rand() % 6 + 1;
@@ -169,7 +169,7 @@ int main(void)
 
   else
   {
-      printf("======Computer bating======\n");
+      printf("======Computer's bating======\n");
       while(1)
       {
           computer = rand() % 6 + 1;
@@ -188,7 +188,7 @@ int main(void)
           printf("Total score: %d run\n", computerscore);
       }
       target = computerscore + 1;
-      printf("Computer score: %d run\n",computerscore);
+      printf("Computer's score: %d run\n",computerscore);
       printf("Target : %d run\n", target);
 
     printf("=======Your bating=======\n");
@@ -221,7 +221,7 @@ int main(void)
     printf("----------------------------------------\n");
 
       printf("Your score: %d run\n",playerscore);
-        printf("Coputer score: %d run\n",computerscore);
+        printf("Computer's score: %d run\n",computerscore);
       if(playerscore >  computerscore)
       {
           printf("Congrats! You win.\n");
