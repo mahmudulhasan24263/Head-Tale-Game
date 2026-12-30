@@ -37,8 +37,8 @@ int main(void)
         printf("It's a tale.");
         if(choice == 0)
         {
-            printf("you won the toss");
-            printf("1.Bat  2.Ball\n");
+            printf("you won the toss.\n");
+            printf("1.Bat  2.Bowl\n");
             scanf("%d",&dec);
             while(dec < 1 || dec > 2)
             {
@@ -78,7 +78,7 @@ int main(void)
            if(choice == 1)
            {
                printf("You won the toss.\n");
-               printf("1.Bat  2.Ball\n");
+               printf("1.Bat  2.Bowl\n");
             scanf("%d",&dec);
             while(dec < 1 || dec > 2)
             {
@@ -138,11 +138,11 @@ int main(void)
 
               playerscore += player;
 
-          printf("Total score: %d\n", playerscore);
+          printf("Total score: %d run\n", playerscore);
       }
       target = playerscore + 1;
-      printf("Your score:%d\n",playerscore);
-      printf("Target: %d\n", target);
+      printf("Your score:%d run\n",playerscore);
+      printf("Target: %d run\n", target);
 
       printf("\n======Computer bating======\n");
       while(1)
@@ -160,7 +160,7 @@ int main(void)
               break;
           }
           computerscore += computer;
-          printf("Total score:%d\n",computerscore);
+          printf("Total score:%d run\n",computerscore);
           if(computerscore >= target)
             break;
       }
@@ -185,11 +185,11 @@ int main(void)
               break;
           }
           computerscore += computer;
-          printf("Total score: %d\n", computerscore);
+          printf("Total score: %d run\n", computerscore);
       }
       target = computerscore + 1;
-      printf("Computer score: %d\n",computerscore);
-      printf("Target : %d\n", target);
+      printf("Computer score: %d run\n",computerscore);
+      printf("Target : %d run\n", target);
 
     printf("=======Your bating=======\n");
       while(1)
@@ -216,7 +216,12 @@ int main(void)
       }
   }
 
-      printf("Final score: You: %d   Computer : %d \n",playerscore,computerscore);
+    printf("----------------------------------------\n");
+    printf("               Final score              \n");
+    printf("----------------------------------------\n");
+
+      printf("Your score: %d run\n",playerscore);
+        printf("Coputer score: %d run\n",computerscore);
       if(playerscore >  computerscore)
       {
           printf("Congrats! You win.\n");
@@ -232,3 +237,4 @@ int main(void)
     return 0;
 
 }
+
