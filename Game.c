@@ -37,7 +37,7 @@ int main(void)
         printf("It's a tale.");
         if(choice == 0)
         {
-            printf("you won the toss");
+            printf("you won the toss.\n");
             printf("1.Bat  2.Ball\n");
             scanf("%d",&dec);
             while(dec < 1 || dec > 2)
