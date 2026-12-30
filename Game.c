@@ -100,7 +100,7 @@ int main(void)
 
            else
            {
-               printf("Computer'sthe toss.\n");
+               printf("Computer won the toss.\n");
                dec = rand() % 2 + 1;
             if (dec == 1)
             {
