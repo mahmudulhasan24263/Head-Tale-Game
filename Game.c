@@ -220,7 +220,7 @@ int main(void)
     printf("               Final score              \n");
     printf("----------------------------------------\n");
 
-      printf("Your score: %d run\n",playeerscore);
+      printf("Your score: %d run\n",playerscore);
         printf("Coputer scoore: %d run\n",computerscore);
       if(playerscore >  computerscore)
       {
