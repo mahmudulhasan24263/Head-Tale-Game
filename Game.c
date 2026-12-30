@@ -216,9 +216,9 @@ int main(void)
       }
   }
 
-    printf("---------------------------------------\n");
+    printf("----------------------------------------\n");
     printf("               Final score              \n");
-    printf("---------------------------------------\n");
+    printf("----------------------------------------\n");
 
       printf("Your score: %d run\n",playeerscore);
         printf("Coputer scoore: %d run\n",computerscore);
