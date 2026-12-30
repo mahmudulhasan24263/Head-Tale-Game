@@ -228,7 +228,7 @@ int main(void)
       }
       else if(playerscore <  computerscore)
       {
-          printf("Computer win. Better luck next time.\n");
+          printf("Computer wins. Better luck time.\n");
       }
 
       else{
